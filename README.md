@@ -13,22 +13,25 @@ Um chatbot simples de terminal, criado em Python. Começa com algumas respostas 
 2. Abre um terminal na pasta do projeto.
 3. Executa:
 
-    
-`python chatbot.py `
+`python` [chatbot.py](chatbot.py)
   
 Em alguns sistemas, o comando pode ser:
 
-`python3 chatbot.py`
+`python3` [chatbot.py](chatbot.py)
 
-Escreve uma pergunta para conversar.
-Escreve /adicionar para ensinar uma pergunta e a resposta correspondente.
-Escreve /sair para terminar.
-As perguntas guardadas são comparadas de forma exata, sem distinguir maiúsculas de minúsculas ou pontuação. Por exemplo, Olá! e ola são tratadas como a mesma pergunta.
+## Como usar
 
-As respostas ensinadas são guardadas em respostas.json, criado automaticamente na pasta do projeto.
+- Escreve uma pergunta para conversar.
 
-Estrutura do projeto
+- Escreve `/adicionar` para ensinar uma pergunta e a resposta correspondente.
 
+- Escreve `/sair` para terminar.
+
+- As perguntas guardadas são comparadas de forma exata, sem distinguir maiúsculas de minúsculas ou pontuação. Por exemplo, 'Olá!' e 'ola' são tratadas como a mesma pergunta.
+
+- As respostas ensinadas são guardadas em `respostas.json`, criado automaticamente, na mesma pasta do programa.
+
+## Estrutura do projeto
 
 ```
 .
@@ -39,6 +42,6 @@ Estrutura do projeto
 
 ```
 
-Limitações
+## Limitações
 
-Este é um chatbot simples baseado em respostas guardadas: não gera respostas novas nem aprende o significado das frases. Podes editar RESPOSTAS_INICIAIS no ficheiro chatbot.py para personalizar as respostas que vêm com o projeto.
+Este é um chatbot simples baseado em respostas guardadas: não gera respostas novas nem aprende o significado das frases. Podes editar as 'RESPOSTAS_INICIAIS' no ficheiro `chatbot.py` para personalizar as respostas que vêm com o projeto.
